@@ -1,0 +1,58 @@
+{
+  "personal": {
+    "full_name": "Ayşe Yılmaz",
+    "title": "Backend Developer",
+    "email": "ayse.yilmaz@example.com",
+    "phone": "+90 555 000 00 00",
+    "city": "İstanbul",
+    "linkedin": "linkedin.com/in/ayseyilmaz-example",
+    "github": "github.com/ayseyilmaz-example",
+    "summary": "Backend developer with 4 years of experience building PHP and Python web services. Focused on clean APIs, database performance and reliable deployments."
+  },
+  "experience": [
+    {
+      "job_title": "Backend Developer",
+      "company": "Example Tech",
+      "location": "İstanbul",
+      "start_date": "2022-01",
+      "is_current": true,
+      "bullets": [
+        "Developed a REST API in PHP serving 40+ internal clients",
+        "Reduced average query time by 35% by redesigning MySQL indexes",
+        "Led migration of deployments to Git-based CI"
+      ]
+    },
+    {
+      "job_title": "Junior Web Developer",
+      "company": "Sample Agency",
+      "location": "Ankara",
+      "start_date": "2020-06",
+      "end_date": "2021-12",
+      "bullets": [
+        "Implemented 15 client websites with PHP, JavaScript and CSS",
+        "Created an internal tool that automated weekly reporting"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "CV Builder",
+      "technologies": "PHP, MySQL, JavaScript",
+      "url": "github.com/ayseyilmaz-example/cv-builder",
+      "description": "ATS-friendly CV builder with seven themes, PDF export and ATS scoring."
+    }
+  ],
+  "education": [
+    { "school": "Example University", "degree": "BSc", "field_of_study": "Computer Engineering", "start_date": "2016", "end_date": "2020" }
+  ],
+  "skills": [
+    { "category": "Backend", "items": ["PHP", "Python", "REST API", "SQL", "MySQL"] },
+    { "category": "Frontend", "items": ["JavaScript", "HTML", "CSS", "React"] },
+    { "category": "Tools", "items": ["Git", "Docker", "Linux"] }
+  ],
+  "languages": [
+    { "name": "Turkish", "level": "Native" },
+    { "name": "English", "level": "Advanced" }
+  ],
+  "interests": ["Open source", "Chess"]
+}
